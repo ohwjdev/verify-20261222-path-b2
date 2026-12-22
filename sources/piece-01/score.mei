@@ -281,7 +281,7 @@
                         <layer xml:id="jhhkhl2" n="1">
                            <rest xml:id="kk81oed" dur="16" />
                            <chord xml:id="n18hzw6" dur="16" stem.dir="up">
-                              <note xml:id="l19mrw6w" oct="3" pname="b" accid.ges="f" />
+                              <note xml:id="l19mrw6w" oct="3" pname="e" type="qa-inside" accid.ges="f" />
                               <note xml:id="ojuvb7p" oct="4" pname="d" />
                               <note xml:id="p1y0yly5" oct="4" pname="g" />
                            </chord>
@@ -403,7 +403,7 @@
                   <measure xml:id="measure-6" n="6" left="rptstart" facs="#zone-1-6">
                      <staff xml:id="section-1-2-p1-staff-1" n="1">
                         <layer xml:id="zwui2c0" n="1">
-                           <note xml:id="and9e4t" dur="8" oct="4" pname="g" stem.dir="up">
+                           <note xml:id="and9e4t" dur="8" oct="4" pname="e" type="qa-outside-6" stem.dir="up">
                               <verse xml:id="qa-verse-1" n="1">
                                  <syl xml:id="qa-syl-1">Row</syl>
                               </verse>
@@ -645,7 +645,7 @@
                      <staff xml:id="section-1-2-p1-staff-19" n="1">
                         <layer xml:id="c3c9onl" n="1">
                            <rest xml:id="dmr9h4r" dur="16" />
-                           <note xml:id="e1vf05xl" dur="16" oct="4" pname="f" stem.dir="up">
+                           <note xml:id="e1vf05xl" dur="16" oct="4" pname="e" type="qa-outside-12" stem.dir="up">
                               <accid xml:id="f1qq44bd" accid="n" func="caution" />
                            </note>
                            <note xml:id="g1ig0pam" dur="16" oct="4" pname="g" stem.dir="up" />
@@ -1304,7 +1304,7 @@
                <section xml:id="section-1">
                   <measure xml:id="measure-28" n="1" facs="#zone-2-11">
                      <staff xml:id="measure-28-staff-1" n="1">
-                        <layer xml:id="measure-28-layer-1" n="1"/>
+                        <layer xml:id="measure-28-layer-1" n="1"><note xml:id="qa-out-m2" type="qa-outside-m2" dur="4" oct="5" pname="c"/></layer>
                      </staff>
                      <staff xml:id="measure-28-staff-2" n="2">
                         <layer xml:id="measure-28-layer-2" n="1"/>
