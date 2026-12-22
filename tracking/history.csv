@@ -22,3 +22,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-22T12:14:36.445Z,T0002,,297915765,claim_encoding,accepted,,campaign.openEditor,1,"{""task_id"":""T0002""}",21
 2026-12-22T12:16:15.184Z,T0002,,297915765,submit_encoding,accepted,,campaign.submitEncoding,1,"{""task_id"":""T0002""}",22
 2026-12-22T12:17:37.644Z,T0002,S0001,297915765,claim_validation,accepted,,campaign.claimValidation,1,"{""task_id"":""T0002"",""subtask_id"":""S0001""}",23
+2026-12-22T12:18:15.257Z,T0002,S0001,297915765,submit_validation,accepted,fail,campaign.submitValidation,2,"{""task_id"":""T0002"",""subtask_id"":""S0001"",""verdict"":""fail""}",24

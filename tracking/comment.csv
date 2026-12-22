@@ -1,1 +1,2 @@
 comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,timestamp,resolved,parent_id,body,fragment
+b842f7dd,T0002,S0001,fail,1,,,297915765,2026-12-22T12:18:15.257Z,,,The lyrics are missing and the last note of measure 12 in the voice is wrong.,
