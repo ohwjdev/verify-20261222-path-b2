@@ -18,6 +18,6 @@ P0008,S0001,pending,,,
 T0001,,encoding_required,,,
 T0001,S0001,pending,,,
 T0002,,validation_required,297915765,2026-12-22T12:20:03.703Z,
-T0002,S0001,validation_required,,,
+T0002,S0001,validation_required,,,fail
 T0003,,encoding_required,,,
 T0003,S0001,pending,,,
