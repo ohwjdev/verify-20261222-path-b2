@@ -24,15 +24,15 @@
                <name xml:id="name-1">Let's Encode!</name>
             </application>
             <application xml:id="app-musibot-dvorak-ola-2-0-2025-03-09" isodate="2026-12-22">
-               <name>Musibot dvorak-ola 2.0-2025-03-09</name>
-               <p>Layout detection by the model dvorak-ola 2.0-2025-03-09.</p>
+               <name xml:id="section-1-1-p1-name-1">Musibot dvorak-ola 2.0-2025-03-09</name>
+               <p xml:id="section-1-1-p1-p-1">Layout detection by the model dvorak-ola 2.0-2025-03-09.</p>
             </application>
             <application xml:id="app-musibot-mzk-staff-2" isodate="2026-12-22">
-               <name>Musibot mzk-staff 2</name>
-               <p>Staff transcription by the pipeline mzk-staff 2 with the model musvit-e2e 2026-11-12-130358-e219.</p>
+               <name xml:id="section-1-1-p1-name-2">Musibot mzk-staff 2</name>
+               <p xml:id="section-1-1-p1-p-2">Staff transcription by the pipeline mzk-staff 2 with the model musvit-e2e 2026-11-12-130358-e219.</p>
             </application>
             <application xml:id="app-mei-friend">
-               <name>mei-friend</name>
+               <name xml:id="section-1-1-p1-name-3">mei-friend</name>
             </application>
          </appInfo>
       </encodingDesc>
@@ -60,68 +60,68 @@
                <p xml:id="p-2">Correct the layout (P0001)</p>
             </changeDesc>
          </change>
-         <change n="3" isodate="2026-12-22">
-            <respStmt>
-               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+         <change xml:id="section-1-1-p1-change-1" n="3" isodate="2026-12-22">
+            <respStmt xml:id="section-1-1-p1-respStmt-1">
+               <persName xml:id="section-1-1-p1-persName-1" auth="GitHub" codedval="297915765">ohwjdev</persName>
             </respStmt>
-            <changeDesc>
-               <p>Set the segmentation (P0002)</p>
+            <changeDesc xml:id="section-1-1-p1-changeDesc-1">
+               <p xml:id="section-1-1-p1-p-3">Set the segmentation (P0002)</p>
             </changeDesc>
          </change>
-         <change n="4" isodate="2026-12-22">
-            <respStmt>
-               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+         <change xml:id="section-1-1-p1-change-2" n="4" isodate="2026-12-22">
+            <respStmt xml:id="section-1-1-p1-respStmt-2">
+               <persName xml:id="section-1-1-p1-persName-2" auth="GitHub" codedval="297915765">ohwjdev</persName>
             </respStmt>
-            <changeDesc>
-               <p>Set the repeats and endings (P0004)</p>
+            <changeDesc xml:id="section-1-1-p1-changeDesc-2">
+               <p xml:id="section-1-1-p1-p-4">Set the repeats and endings (P0004)</p>
             </changeDesc>
          </change>
-         <change n="5" isodate="2026-12-22">
-            <respStmt>
-               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+         <change xml:id="section-1-1-p1-change-3" n="5" isodate="2026-12-22">
+            <respStmt xml:id="section-1-1-p1-respStmt-3">
+               <persName xml:id="section-1-1-p1-persName-3" auth="GitHub" codedval="297915765">ohwjdev</persName>
             </respStmt>
-            <changeDesc>
-               <p>Set the score definition (P0006)</p>
+            <changeDesc xml:id="section-1-1-p1-changeDesc-3">
+               <p xml:id="section-1-1-p1-p-5">Set the score definition (P0006)</p>
             </changeDesc>
          </change>
-         <change n="6" isodate="2026-12-22">
-            <respStmt>
-               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+         <change xml:id="section-1-1-p1-change-4" n="6" isodate="2026-12-22">
+            <respStmt xml:id="section-1-1-p1-respStmt-4">
+               <persName xml:id="section-1-1-p1-persName-4" auth="GitHub" codedval="297915765">ohwjdev</persName>
             </respStmt>
-            <changeDesc>
-               <p>Set the score definition (P0007)</p>
+            <changeDesc xml:id="section-1-1-p1-changeDesc-4">
+               <p xml:id="section-1-1-p1-p-6">Set the score definition (P0007)</p>
             </changeDesc>
          </change>
-         <change n="7" isodate="2026-12-22">
-            <respStmt>
-               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+         <change xml:id="section-1-1-p1-change-5" n="7" isodate="2026-12-22">
+            <respStmt xml:id="section-1-1-p1-respStmt-5">
+               <persName xml:id="section-1-1-p1-persName-5" auth="GitHub" codedval="297915765">ohwjdev</persName>
             </respStmt>
-            <changeDesc>
-               <p>Encoding of T0002 accepted.</p>
+            <changeDesc xml:id="section-1-1-p1-changeDesc-5">
+               <p xml:id="section-1-1-p1-p-7">Encoding of T0002 accepted.</p>
             </changeDesc>
          </change>
-         <change n="8" isodate="2026-12-22">
-            <respStmt>
-               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+         <change xml:id="section-1-1-p1-change-6" n="8" isodate="2026-12-22">
+            <respStmt xml:id="section-1-1-p1-respStmt-6">
+               <persName xml:id="section-1-1-p1-persName-6" auth="GitHub" codedval="297915765">ohwjdev</persName>
             </respStmt>
-            <changeDesc>
-               <p>QA: two edits in the segment</p>
+            <changeDesc xml:id="section-1-1-p1-changeDesc-6">
+               <p xml:id="section-1-1-p1-p-8">QA: two edits in the segment</p>
             </changeDesc>
          </change>
-         <change n="9" isodate="2026-12-22">
-            <respStmt>
-               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+         <change xml:id="section-1-1-p1-change-7" n="9" isodate="2026-12-22">
+            <respStmt xml:id="section-1-1-p1-respStmt-7">
+               <persName xml:id="section-1-1-p1-persName-7" auth="GitHub" codedval="297915765">ohwjdev</persName>
             </respStmt>
-            <changeDesc>
-               <p>QA: restore the submitted encoding and add a syllable in measure 7</p>
+            <changeDesc xml:id="section-1-1-p1-changeDesc-7">
+               <p xml:id="section-1-1-p1-p-9">QA: restore the submitted encoding and add a syllable in measure 7</p>
             </changeDesc>
          </change>
-         <change n="10" isodate="2026-12-22">
-            <respStmt>
-               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+         <change xml:id="section-1-1-p1-change-8" n="10" isodate="2026-12-22">
+            <respStmt xml:id="section-1-1-p1-respStmt-8">
+               <persName xml:id="section-1-1-p1-persName-8" auth="GitHub" codedval="297915765">ohwjdev</persName>
             </respStmt>
-            <changeDesc>
-               <p>Set the repeats and endings (P0003)</p>
+            <changeDesc xml:id="section-1-1-p1-changeDesc-8">
+               <p xml:id="section-1-1-p1-p-10">Set the repeats and endings (P0003)</p>
             </changeDesc>
          </change>
       </revisionDesc>
@@ -194,60 +194,209 @@
                <section xml:id="section-1-1" n="1" label="Introduction">
                   <pb xml:id="pb-1" n="1" facs="#surface-1"/>
                   <measure xml:id="measure-1" n="1" facs="#zone-1-1">
-                     <staff xml:id="measure-1-staff-1" n="1">
-                        <layer xml:id="measure-1-layer-1" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-1" n="1">
+                        <layer xml:id="section-1-1-p1-layer-1" n="1">
+                           <mRest xml:id="section-1-1-p1-mRest-1"/>
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-1-staff-2" n="2">
-                        <layer xml:id="measure-1-layer-2" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-2" n="2">
+                        <layer xml:id="d1yuv7pc" n="1">
+                           <rest xml:id="epohd5y" dur="16" />
+                           <chord xml:id="hhdk4wl" dur="16" stem.dir="up">
+                              <note xml:id="f150obmp" oct="3" pname="b" accid.ges="f" />
+                              <note xml:id="i10sx0o6" oct="4" pname="d" />
+                              <note xml:id="jiso7dz" oct="4" pname="g" />
+                           </chord>
+                           <rest xml:id="k8hb33i" dur="16" />
+                           <chord xml:id="nz7czm2" dur="16" stem.dir="up">
+                              <note xml:id="l1r7vepa" oct="3" pname="b" accid.ges="f" />
+                              <note xml:id="o1k431uw" oct="4" pname="d" />
+                              <note xml:id="p3kwra3" oct="4" pname="g" />
+                           </chord>
+                           <rest xml:id="q1fwxkr5" dur="16" />
+                           <chord xml:id="s1kedexz" dur="16" stem.dir="up">
+                              <note xml:id="r9hgkrf" oct="3" pname="a" />
+                              <note xml:id="t1scmv09" oct="4" pname="d" />
+                              <note xml:id="u1w39dvu" oct="4" pname="f" accid="s"/>
+                           </chord>
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-1-staff-3" n="3">
-                        <layer xml:id="measure-1-layer-3" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-3" n="3">
+                        <layer xml:id="f1e819vr" n="1">
+                           <note xml:id="gjpnyt7" dur="16" oct="2" pname="g" stem.dir="up" />
+                           <rest xml:id="h1e87mpq" dur="16" />
+                           <note xml:id="iy3az1t" dur="16" oct="2" pname="b" stem.dir="up" accid.ges="f" />
+                           <rest xml:id="kio3qj2" dur="16" />
+                           <note xml:id="lgxg0v6" dur="16" oct="3" pname="d" stem.dir="up" />
+                           <rest xml:id="m19kkazo" dur="16" />
+                        </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-2" n="2" facs="#zone-1-2">
-                     <staff xml:id="measure-2-staff-1" n="1">
-                        <layer xml:id="measure-2-layer-1" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-4" n="1">
+                        <layer xml:id="section-1-1-p1-layer-2" n="1">
+                           <mRest xml:id="section-1-1-p1-mRest-2"/>
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-2-staff-2" n="2">
-                        <layer xml:id="measure-2-layer-2" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-5" n="2">
+                        <layer xml:id="g10q257z" n="1">
+                           <rest xml:id="h1xwcmv1" dur="16" />
+                           <chord xml:id="k1js8eyb" dur="16" stem.dir="up">
+                              <note xml:id="i1mc7fqo" oct="3" pname="b" accid.ges="f" />
+                              <note xml:id="lkorzav" oct="4" pname="d" />
+                              <note xml:id="m12p4sdr" oct="4" pname="g" />
+                           </chord>
+                           <rest xml:id="nm6etfj" dur="16" />
+                           <chord xml:id="qdkgyc4" dur="16" stem.dir="up">
+                              <note xml:id="oodnnmb" oct="3" pname="b" accid.ges="f" />
+                              <note xml:id="r1suostt" oct="4" pname="d" />
+                              <note xml:id="s7nrlkb" oct="4" pname="g" />
+                           </chord>
+                           <rest xml:id="t12gizxg" dur="16" />
+                           <chord xml:id="v1fnu7eh" dur="16" stem.dir="up">
+                              <note xml:id="u2aigo2" oct="3" pname="a" />
+                              <note xml:id="w14nzg2f" oct="4" pname="d" />
+                              <note xml:id="xl9i91v" oct="4" pname="f" accid="s"/>
+                           </chord>
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-2-staff-3" n="3">
-                        <layer xml:id="measure-2-layer-3" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-6" n="3">
+                        <layer xml:id="x1ivzhsn" n="1">
+                           <note xml:id="y1duqevk" dur="16" oct="2" pname="g" stem.dir="up" />
+                           <rest xml:id="z1v0mgha" dur="16" />
+                           <note xml:id="a9f3y8i" dur="16" oct="2" pname="b" stem.dir="up" accid.ges="f" />
+                           <rest xml:id="cl8y4bs" dur="16" />
+                           <note xml:id="d11jnw9u" dur="16" oct="3" pname="d" stem.dir="up" />
+                           <rest xml:id="e19ho3lj" dur="16" />
+                        </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-3" n="3" facs="#zone-1-3">
-                     <staff xml:id="measure-3-staff-1" n="1">
-                        <layer xml:id="measure-3-layer-1" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-7" n="1">
+                        <layer xml:id="section-1-1-p1-layer-3" n="1">
+                           <mRest xml:id="section-1-1-p1-mRest-3"/>
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-3-staff-2" n="2">
-                        <layer xml:id="measure-3-layer-2" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-8" n="2">
+                        <layer xml:id="jhhkhl2" n="1">
+                           <rest xml:id="kk81oed" dur="16" />
+                           <chord xml:id="n18hzw6" dur="16" stem.dir="up">
+                              <note xml:id="l19mrw6w" oct="3" pname="b" accid.ges="f" />
+                              <note xml:id="ojuvb7p" oct="4" pname="d" />
+                              <note xml:id="p1y0yly5" oct="4" pname="g" />
+                           </chord>
+                           <rest xml:id="qfj5jft" dur="16" />
+                           <chord xml:id="taqwah2" dur="16" stem.dir="up">
+                              <note xml:id="r4fgc6y" oct="3" pname="b" accid.ges="f" />
+                              <note xml:id="u9au873" oct="4" pname="d" />
+                              <note xml:id="v1vaeule" oct="4" pname="g" />
+                           </chord>
+                           <rest xml:id="w17ogl65" dur="16" />
+                           <chord xml:id="y78wgwq" dur="16" stem.dir="up">
+                              <note xml:id="xcyw3xa" oct="3" pname="a" />
+                              <note xml:id="z1otmgiu" oct="4" pname="d" />
+                              <note xml:id="a1klbtfe" oct="4" pname="f" accid="s"/>
+                           </chord>
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-3-staff-3" n="3">
-                        <layer xml:id="measure-3-layer-3" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-9" n="3">
+                        <layer xml:id="p1mvfbja" n="1">
+                           <note xml:id="q17ugg5d" dur="16" oct="2" pname="g" stem.dir="up" />
+                           <rest xml:id="r1w1vyzm" dur="16" />
+                           <note xml:id="s1pt01zy" dur="16" oct="2" pname="b" stem.dir="up" accid.ges="f" />
+                           <rest xml:id="u14fexrq" dur="16" />
+                           <note xml:id="v1fq08er" dur="16" oct="3" pname="d" stem.dir="up" />
+                           <rest xml:id="w1izrryr" dur="16" />
+                        </layer>
                      </staff>
                   </measure>
                   <sb xml:id="sb-1-4" n="1"/>
+                  <scoreDef xml:id="section-1-1-p1-scoreDef-1">
+                     <staffGrp xml:id="section-1-1-p1-staffGrp-1">
+                        <staffDef xml:id="section-1-1-p1-staffDef-1" n="1" visible="true"/>
+                     </staffGrp>
+                  </scoreDef>
                   <measure xml:id="measure-4" n="4" facs="#zone-1-4">
-                     <staff xml:id="measure-4-staff-1" n="1">
-                        <layer xml:id="measure-4-layer-1" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-10" n="1">
+                        <layer xml:id="i147ur2w" n="1">
+                           <note xml:id="j1ktzunh" dur="8" oct="4" pname="g" stem.dir="up" />
+                           <note xml:id="kvwoipi" dur="8" oct="4" pname="g" stem.dir="up" />
+                           <note xml:id="l1tqfb5v" dur="8" oct="4" pname="g" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-4-staff-2" n="2">
-                        <layer xml:id="measure-4-layer-2" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-11" n="2">
+                        <layer xml:id="m1iuqwdh" n="1">
+                           <rest xml:id="n1fnw2yu" dur="16" />
+                           <chord xml:id="qfmcixa" dur="16" stem.dir="up">
+                              <note xml:id="o16b9o6x" oct="3" pname="b" accid.ges="f" />
+                              <note xml:id="rx4ljji" oct="4" pname="d" />
+                              <note xml:id="s1h6jt92" oct="4" pname="g" />
+                           </chord>
+                           <rest xml:id="t1vkabpq" dur="16" />
+                           <chord xml:id="w62ncys" dur="16" stem.dir="up">
+                              <note xml:id="ud4tmb1" oct="3" pname="b" accid.ges="f" />
+                              <note xml:id="x1a68t89" oct="4" pname="d" />
+                              <note xml:id="y1rvpev9" oct="4" pname="g" />
+                           </chord>
+                           <rest xml:id="z15gmat3" dur="16" />
+                           <chord xml:id="c1wn7gwj" dur="16" stem.dir="up">
+                              <note xml:id="aop4691" oct="3" pname="b" accid.ges="f" />
+                              <note xml:id="doxvgkx" oct="4" pname="d" />
+                              <note xml:id="el5co0g" oct="4" pname="g" />
+                           </chord>
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-4-staff-3" n="3">
-                        <layer xml:id="measure-4-layer-3" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-12" n="3">
+                        <layer xml:id="h1s2nyvm" n="1">
+                           <note xml:id="ib9ka4y" dur="8" oct="2" pname="g" stem.dir="up" />
+                           <note xml:id="jrhdyqr" dur="8" oct="3" pname="g" stem.dir="down" />
+                           <note xml:id="ky848q9" dur="8" oct="2" pname="g" stem.dir="up" />
+                        </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-5" n="5" facs="#zone-1-5">
-                     <staff xml:id="measure-5-staff-1" n="1">
-                        <layer xml:id="measure-5-layer-1" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-13" n="1">
+                        <layer xml:id="wg05obb" n="1">
+                           <beam xml:id="x171w4ld">
+                              <note xml:id="y10lmp6d" dur="16" oct="4" pname="g" grace="acc" stem.dir="up" />
+                              <note xml:id="agkt0q8" dur="16" oct="4" pname="b" grace="acc" stem.dir="up" accid.ges="f" />
+                           </beam>
+                           <note xml:id="c6f7gmr" dots="1" dur="16" oct="4" pname="a" stem.dir="up" />
+                           <note xml:id="d15ko0vs" dur="32" oct="4" pname="g" stem.dir="up" />
+                           <note xml:id="e1b1pwmy" dur="8" oct="4" pname="a" stem.dir="up" />
+                           <note xml:id="fqol51k" dur="8" oct="4" pname="d" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-5-staff-2" n="2">
-                        <layer xml:id="measure-5-layer-2" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-14" n="2">
+                        <layer xml:id="p1n197pg" n="1">
+                           <rest xml:id="q11txwki" dur="16" />
+                           <chord xml:id="s167zi68" dur="16" stem.dir="up">
+                              <note xml:id="r18c35ku" oct="3" pname="a" />
+                              <note xml:id="t16a3q3g" oct="4" pname="d" />
+                              <note xml:id="u1n5xqgx" oct="4" pname="f" accid="s"/>
+                           </chord>
+                           <rest xml:id="w19wsall" dur="16" />
+                           <chord xml:id="y1ppftdt" dur="16" stem.dir="up">
+                              <note xml:id="xcveg0y" oct="3" pname="a" />
+                              <note xml:id="zj4kwg" oct="4" pname="d" />
+                              <note xml:id="af543by" oct="4" pname="f" accid.ges="s" />
+                           </chord>
+                           <rest xml:id="c1d1hiec" dur="16" />
+                           <chord xml:id="e1gnguyx" dur="16" stem.dir="up">
+                              <note xml:id="d1ce6ipa" oct="3" pname="a" />
+                              <note xml:id="f10hrloj" oct="4" pname="d" />
+                              <note xml:id="gryeyoc" oct="4" pname="f" accid.ges="s" />
+                           </chord>
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-5-staff-3" n="3">
-                        <layer xml:id="measure-5-layer-3" n="1"/>
+                     <staff xml:id="section-1-1-p1-staff-15" n="3">
+                        <layer xml:id="v1ddidmc" n="1">
+                           <note xml:id="w1fmv2fv" dur="8" oct="3" pname="d" stem.dir="up" />
+                           <note xml:id="x1wdulor" dur="8" oct="2" pname="d" stem.dir="up" />
+                           <note xml:id="yv84jao" dur="8" oct="3" pname="d" stem.dir="up" />
+                        </layer>
                      </staff>
+                     <slur xml:id="z5tyygu" startid="#y10lmp6d" endid="#c6f7gmr" />
                   </measure>
                </section>
                <section xml:id="section-1-2" n="2" label="Verses">
